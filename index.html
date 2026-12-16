@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="ÆVIS designs and builds custom e-commerce websites and online stores for brands, creators and businesses.">
+  <title>ÆVIS — Digital Commerce Studio</title>
+  <style>
+    :root{--bg:#050505;--panel:#0b0d10;--panel2:#101318;--text:#f4f6fa;--muted:#a3aab5;--blue:#168bff;--line:#202833;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .site-header{height:78px;position:sticky;top:0;z-index:20;background:rgba(5,5,5,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:9px;font-size:27px;font-weight:850;letter-spacing:-1.8px}.brand-mark{color:var(--blue);font-size:32px;line-height:1;text-shadow:0 0 16px #168bff55}.brand span:last-child{color:#f4f6fa}.nav{display:flex;align-items:center;gap:34px}.nav a{font-size:14px;color:#c5cbd4;transition:color .2s}.nav a:hover,.nav a.active{color:var(--blue)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--blue);border-radius:999px;padding:11px 21px;color:#fff;background:transparent;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer}.nav-cta:hover,.button:hover{background:#0878df22;box-shadow:0 0 24px #168bff20;transform:translateY(-2px)}.button.primary{background:var(--blue);color:#00101f;font-weight:700;box-shadow:0 8px 28px #168bff25}.button.primary:hover{background:#49a7ff}.menu-toggle{display:none;border:1px solid var(--line);background:#0b0d10;color:white;border-radius:10px;padding:8px 11px;font-size:20px}
+    main{overflow:hidden}.hero{padding:82px 0 68px;display:grid;grid-template-columns:230px 1fr;align-items:center;gap:42px}.avatar{width:210px;height:210px;border-radius:50%;border:2px solid var(--blue);display:grid;place-items:center;background:#080b10;box-shadow:0 0 28px #168bff16}.avatar span{font-size:92px;font-weight:800;letter-spacing:-9px;color:var(--blue);padding-right:9px}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:750}.hero h1{font-size:clamp(34px,5vw,57px);line-height:1.12;letter-spacing:-2px;margin:12px 0 8px}.hero h1 .accent{color:var(--blue)}.role{font-size:clamp(18px,2.5vw,25px);font-weight:650;margin:0 0 10px}.intro{max-width:650px;color:var(--muted);font-size:17px;margin:0 0 24px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.button.secondary{border-color:#344252;color:#e5eaf1}.button.secondary:hover{border-color:var(--blue)}
+    .section{padding:42px 0 62px}.section-heading{display:flex;align-items:center;gap:17px;margin-bottom:24px}.section-heading:before{content:"";width:62px;height:3px;background:var(--blue);box-shadow:0 0 12px #168bff55}.section-heading h2{font-size:27px;letter-spacing:-.7px;margin:0}.section-sub{color:var(--muted);margin:-12px 0 25px 79px;font-size:14px}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{border:1px solid #252b34;border-radius:15px;overflow:hidden;background:var(--panel);transition:transform .22s,border-color .22s,box-shadow .22s}.project:hover{transform:translateY(-5px);border-color:#176fba;box-shadow:0 12px 34px #0008}.project-preview{height:205px;padding:13px;background:#090b0e;position:relative;overflow:hidden}.browser{height:100%;border:1px solid #29313b;border-radius:8px;background:#0e1116;overflow:hidden}.browser-bar{height:25px;border-bottom:1px solid #242a33;display:flex;align-items:center;gap:5px;padding:0 9px;color:#8d98a7;font-size:8px}.dot{width:5px;height:5px;border-radius:50%;background:#46515e}.mini-content{padding:20px 16px;height:calc(100% - 25px);position:relative;overflow:hidden}.mini-label{font-size:8px;letter-spacing:1.5px;color:#7d8b9b;text-transform:uppercase}.mini-title{font-size:23px;font-weight:800;line-height:1.05;letter-spacing:-.8px;margin-top:9px;max-width:68%}.mini-title em{font-style:normal;color:var(--blue)}.mini-copy{font-size:8px;color:#a8b0ba;margin-top:8px;max-width:62%}.mini-pill{display:inline-block;margin-top:12px;background:var(--blue);color:#00101f;border-radius:20px;padding:5px 10px;font-size:7px;font-weight:800}.mini-art{position:absolute;right:10px;bottom:4px;width:43%;height:75%;border-radius:8px;background:linear-gradient(145deg,#263444,#090b0e 65%);border:1px solid #344456;transform:skewY(-5deg)}.mini-art:after{content:"";position:absolute;inset:15%;border:1px solid #168bff88;border-radius:5px}.fashion .mini-art{background:linear-gradient(145deg,#303238,#0b0c0f 70%)}.tech .mini-art{background:linear-gradient(145deg,#142b45,#080b10 70%)}.project-info{display:flex;align-items:center;justify-content:space-between;padding:14px 17px;border-top:1px solid #222a33}.project-info h3{font-size:16px;font-weight:600;margin:0}.project-info button{border:0;background:none;color:var(--blue);font-size:25px;cursor:pointer;line-height:1}.project-info button:hover{transform:translateX(4px)}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px}.about-copy,.service-card,.contact-card{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:24px}.about-copy p{color:var(--muted);margin:0 0 12px}.service-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.service{padding:15px;border:1px solid #222a33;border-radius:10px;background:#090b0e}.service strong{display:block;font-size:14px}.service span{font-size:12px;color:var(--muted)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card h3{margin:0 0 8px;font-size:19px}.contact-card p{margin:0;color:var(--muted);font-size:14px}.contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.contact-note{font-size:12px!important;margin-top:15px!important;color:#7e8998!important}.footer{border-top:1px solid var(--line);padding:22px 0;color:#929ba8;font-size:13px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}.footer strong{color:var(--blue)}.socials{display:flex;gap:18px}.socials a:hover{color:var(--blue)}
+    dialog{width:min(520px,calc(100% - 32px));border:1px solid #2c3948;border-radius:16px;background:#0b0e13;color:var(--text);padding:25px;box-shadow:0 20px 80px #000c}dialog::backdrop{background:#000b;backdrop-filter:blur(4px)}dialog h3{margin:0 0 8px}dialog p{color:var(--muted)}.dialog-close{float:right;border:1px solid var(--line);background:#111820;color:white;border-radius:8px;padding:5px 10px;cursor:pointer}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.nav{gap:18px}.hero{grid-template-columns:170px 1fr;gap:26px;padding-top:62px}.avatar{width:160px;height:160px}.avatar span{font-size:72px}.projects{grid-template-columns:repeat(2,1fr)}.project:last-child{grid-column:span 2}.about-grid{grid-template-columns:1fr}}
+    @media(max-width:600px){.wrap{width:min(100% - 32px,var(--max))}.site-header{height:68px}.brand{font-size:24px}.menu-toggle{display:block}.nav{display:none;position:absolute;left:16px;right:16px;top:67px;padding:16px;background:#0b0d10;border:1px solid var(--line);border-radius:12px;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:12px 8px}.nav-cta{display:none}.hero{grid-template-columns:1fr;text-align:center;padding:45px 0 40px;gap:22px}.avatar{width:132px;height:132px;margin:auto}.avatar span{font-size:61px}.intro{font-size:15px}.hero-actions{justify-content:center}.section{padding:30px 0 42px}.section-heading h2{font-size:24px}.section-heading:before{width:42px}.section-sub{margin-left:59px}.projects{grid-template-columns:1fr}.project:last-child{grid-column:auto}.project-preview{height:190px}.service-list{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.socials{justify-content:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="ÆVIS home"><span class="brand-mark">Æ</span><span>VIS</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a><a href="#work">My Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Hire Me <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div class="avatar" aria-label="ÆVIS logo"><span>Æ</span></div>
+      <div>
+        <div class="eyebrow">Digital Commerce Studio</div>
+        <h1><span class="accent">Æ</span>VIS</h1>
+        <p class="role">Web Designer &amp; <span class="accent">E-commerce</span> Developer</p>
+        <p class="intro">I create custom online stores and websites for brands, creators and businesses — designed to make browsing, ordering and buying simple.</p>
+        <div class="hero-actions"><a class="button primary" href="#contact">Hire Me <span aria-hidden="true">→</span></a><a class="button secondary" href="#work">Explore My Work</a></div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="work">
+      <div class="section-heading"><h2>My Work</h2></div>
+      <p class="section-sub">A few sample concepts showing the kinds of websites I can create.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="project-preview">
+            <div class="browser"><div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px">NORTH / STORE</span></div><div class="mini-content"><div class="mini-label">New collection</div><div class="mini-title">Built for<br><em>every day.</em></div><div class="mini-copy">Discover the latest essentials.</div><span class="mini-pill">SHOP COLLECTION</span><div class="mini-art"></div></div></div>
+          </div>
+          <div class="project-info"><h3>Fashion E-commerce Store</h3><button type="button" data-project="fashion" aria-label="View fashion store concept">→</button></div>
+        </article>
+        <article class="project">
+          <div class="project-preview">
+            <div class="browser"><div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px">FORME / BEAUTY</span></div><div class="mini-content fashion"><div class="mini-label">The daily ritual</div><div class="mini-title">Care that<br><em>feels good.</em></div><div class="mini-copy">Explore a considered collection.</div><span class="mini-pill">DISCOVER MORE</span><div class="mini-art"></div></div></div>
+          </div>
+          <div class="project-info"><h3>Beauty Brand Website</h3><button type="button" data-project="beauty" aria-label="View beauty website concept">→</button></div>
+        </article>
+        <article class="project">
+          <div class="project-preview">
+            <div class="browser"><div class="browser-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span style="margin-left:8px">PULSE / TECH</span></div><div class="mini-content tech"><div class="mini-label">Technology, simplified</div><div class="mini-title">Make room<br>for <em>more.</em></div><div class="mini-copy">Tools for your next big idea.</div><span class="mini-pill">EXPLORE PRODUCTS</span><div class="mini-art"></div></div></div>
+          </div>
+          <div class="project-info"><h3>Technology Store</h3><button type="button" data-project="tech" aria-label="View technology store concept">→</button></div>
+        </article>
+      </div>
+      <p class="contact-note">Portfolio note: These are illustrative concept designs, not commissioned client projects.</p>
+    </section>
+
+    <section class="wrap section reveal" id="about">
+      <div class="section-heading"><h2>About ÆVIS</h2></div>
+      <div class="about-grid">
+        <div class="about-copy"><p>ÆVIS is a digital commerce studio focused on building clear, modern online experiences.</p><p>From product pages and shopping carts to complete online stores, the goal is to help businesses give their customers a simple way to discover products and place orders.</p><p>Each project is shaped around the client's brand, products and needs.</p></div>
+        <div class="service-card"><div class="eyebrow" style="margin-bottom:14px">What I create</div><div class="service-list"><div class="service"><strong>Online Stores</strong><span>Product catalogues and carts</span></div><div class="service"><strong>Checkout</strong><span>Ordering and payment flows</span></div><div class="service"><strong>Business Sites</strong><span>Pages for brands and services</span></div><div class="service"><strong>Storefronts</strong><span>Social-media-to-store links</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="wrap section reveal" id="contact">
+      <div class="section-heading"><h2>Let's Work Together</h2></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Have a project in mind?</h3><p>Tell me about your business, what you sell and what you'd like your website to do. We can discuss the right type of online store for your needs.</p><div class="contact-links"><a class="button primary" href="mailto:hello@example.com?subject=Website%20project%20inquiry">Email ÆVIS ↗</a></div><p class="contact-note">Before publishing, replace hello@example.com with your business email.</p></div>
+        <div class="contact-card"><h3>What to include</h3><p>When you get in touch, share your business or social page, the products or services you offer, and any website examples you like. This helps define the project clearly.</p><p class="contact-note">Social links and WhatsApp contact can be added once your business accounts are ready.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><div>© <span id="year"></span> <strong>ÆVIS</strong> · Digital Commerce Studio</div><div class="socials"><a href="#contact">Contact</a><a href="#work">My Work</a><a href="#home">Back to top ↑</a></div></div></footer>
+
+  <dialog id="project-dialog"><button class="dialog-close" type="button" aria-label="Close project details">✕</button><div class="eyebrow">Concept project</div><h3 id="dialog-title">Project</h3><p id="dialog-copy"></p><p class="contact-note">This is a portfolio concept to demonstrate a possible design direction.</p><a class="button primary" href="#contact" id="dialog-contact">Discuss a similar website ↗</a></dialog>
+  <script>
+    const menuButton=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('.nav');
+    menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation':'Open navigation');menuButton.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰'}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const details={fashion:['Fashion E-commerce Store','A concept for a clothing brand, with a collection-led homepage, product browsing, product detail pages, size and colour choices, a cart and a clear checkout journey.'],beauty:['Beauty Brand Website','A concept for a beauty business, with product collections, editorial content, product details and a simple path from discovery to ordering.'],tech:['Technology Store','A concept for an electronics seller, with category navigation, product comparisons, search, product information and an online ordering flow.']};
+    const dialog=document.getElementById('project-dialog');
+    document.querySelectorAll('[data-project]').forEach(button=>button.addEventListener('click',()=>{const item=details[button.dataset.project];document.getElementById('dialog-title').textContent=item[0];document.getElementById('dialog-copy').textContent=item[1];dialog.showModal()}));
+    document.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());
+    document.getElementById('dialog-contact').addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+    const sections=[...document.querySelectorAll('main section[id]')];const navLinks=[...document.querySelectorAll('.nav a')];
+    const activeObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-35% 0px -55% 0px'});
+    sections.forEach(section=>activeObserver.observe(section));
+  </script>
+</body>
+</html>
